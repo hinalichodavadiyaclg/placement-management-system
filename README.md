@@ -21,3 +21,5 @@ necessary modifications, resolve at least one conflict, and merge both
 branches into the main branch. 
 
 # Design
+ resolve at least one conflict, and merge both 
+branches into the main branch. 
